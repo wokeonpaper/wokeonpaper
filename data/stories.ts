@@ -1063,6 +1063,131 @@ const allStories: Story[] = [
       },
     ],
   },
+  {
+    id: 14,
+    slug: "climate-week-flight-emissions",
+    title: "Almost 80,000 People Flew to New York to Talk About Climate Change",
+    dek: "Their flights to Climate Week NYC could emit 220,000 tonnes of CO₂e. Would cancelling the event itself be a climate action?",
+    tag: "Climate & Power",
+    cover: "/stories/climate-week-cover.jpg",
+    author: "Social Sector Majdoor Union",
+    authorHandle: "wokeonpaper",
+    readTime: "5 min read",
+    publishedAt: "2026-09-28",
+    sections: [
+      {
+        heading: "Every Year, the Crisis Gets Worse",
+        paragraphs: [
+          `Every year, Climate Week brings thousands of people together to discuss the climate crisis. Every year, the climate crisis gets worse.`,
+          `Would **cancelling the event itself** be a climate action?`,
+        ],
+      },
+      {
+        heading: "Eighteen Climate Weeks Later, the CO₂ Curve Still Has Not Got the Memo",
+        paragraphs: [
+          `Climate Week began in 2009, when the air held about **387 parts per million** of CO₂. By 2024 it held about **425**. In 2025, fossil fuel emissions hit **another record high**.`,
+          `The week keeps growing. So does the curve. Every dot is a year that had a Climate Week.`,
+        ],
+        figures: [
+          {
+            src: "/stories/climate-week-02.jpg",
+            caption: "CO₂ in the air, 2009–2024. Data from NOAA Mauna Loa annual means, Global Carbon Project 2025, Climate Group.",
+          },
+        ],
+      },
+      {
+        heading: "Saving the Planet Now Requires Everyone Who Can Afford the Flight",
+        paragraphs: [
+          `Organisers say Climate Week draws **over 100,000 people**. Say 8 in 10 fly in. That makes **80,000 flyers**. Here is what their return trips add up to.`,
+          `Change a few guesses and you land **between 200,000 and 235,000 tonnes**.`,
+        ],
+        table: {
+          title: "Estimated emissions from flights to Climate Week NYC",
+          columns: ["Where flyers come from", "Tonnes of CO₂e"],
+          rows: [
+            ["North America", "20,000"],
+            ["Europe", "81,000"],
+            ["Asia, Africa, Latin America", "99,000"],
+            ["Making the jet fuel", "33,000"],
+            ["**Total**", "**≈ 233,000**"],
+          ],
+          highlightRows: [4],
+          source: "UK DEFRA 2025 flight factors with contrail effects. Return trips of about 4,000 km, 12,000 km and 22,000 km. One in four long-haul flyers in business class, about 2.9 times the emissions per seat. Private jets not included.",
+        },
+      },
+      {
+        heading: "What One Week in New York Looks Like for Common People",
+        paragraphs: [
+          `**100,000 Indians** would need a whole year to emit what these flights emit in one week. The average Indian emits about 2.2 tonnes of CO₂ a year.`,
+          `That is **3×** the flight emissions of every government delegate at COP29 in Baku, which came to 76,931 tonnes. The unofficial week now outflies the official summit.`,
+          `It works out to **2.75 tonnes per flyer**, on average: more than an average Indian emits in a year, spent on one week of panels.`,
+        ],
+        figures: [
+          {
+            src: "/stories/climate-week-04.jpg",
+            caption: "Data from Our World in Data (India, 2024) and Communications Sustainability, Nature Portfolio (2026).",
+          },
+        ],
+      },
+      {
+        heading: "And for Those Who Find Airports Tiring",
+        paragraphs: [
+          `Only about **256,000 people** on Earth fly private. That is 0.003% of humanity.`,
+          `A private jet emits **10 to 14 times more CO₂** per passenger than a regular airliner. An average Indian needs nearly 14 years to emit that much.`,
+          `**Jeff Bezos flew by private jet to COP26**, the UN Climate Change Conference. Aviation data compiled by WingX found that **118 business jets flew into Glasgow and Edinburgh** around the beginning of COP26, with their combined emissions estimated to exceed 1,400 tonnes of CO₂. At COP27, researchers counted around 315 private jet journeys.`,
+          `Surprise: Climate Week NYC does not publish its private jet count.`,
+        ],
+        figures: [
+          {
+            src: "/stories/climate-week-05.jpg",
+            caption: "Data from Institute for Policy Studies, High Flyers 2026, and Bon Pote.",
+          },
+        ],
+      },
+      {
+        heading: "The Price of a Seat at the Table",
+        paragraphs: [
+          `Want a seat inside The Hub Live, the flagship summit? **$1,100 per person**, by application, two people per organisation.`,
+          `**Sponsors talk for free. NGOs pay a late fee to talk about the planet.**`,
+        ],
+        table: {
+          title: "Official Climate Week NYC 2026 event listing fees",
+          columns: ["Who is listing", "By 7 August", "From 8 August"],
+          rows: [
+            ["Companies", "$600", "$1,200"],
+            ["NGOs and nonprofits", "$0, donation requested (no travel & stay)", "$300"],
+            ["Sponsors and partners", "$0", "$0"],
+          ],
+          highlightRows: [2],
+          source: "Climate Week NYC 2026 terms and conditions and attend page, Emitree event guide",
+        },
+      },
+      {
+        heading: "Some Cannot Buy a Seat at Any Price",
+        paragraphs: [],
+        list: [
+          `Since 1 January 2026, the US blocks visitor visas for people from **39 countries**, including Haiti, Chad, Niger, Somalia, Sudan, Zambia and the Pacific island of Tonga. They live the climate crisis. They cannot come and discuss it.`,
+          `At the UN Indigenous forum in New York this April, **Indigenous delegates reported visa denials** and open hostility. Some never made it.`,
+          `The rest face hotel rooms at **$550 or more a night**. Climate Week offers no hotel blocks.`,
+        ],
+        figures: [
+          {
+            src: "/stories/climate-week-07.jpg",
+            caption: "Data from US Presidential Proclamation 10998, Council on Foreign Relations, Grist (April 2026), C&EN (September 2026), Climate Week NYC FAQ.",
+          },
+        ],
+      },
+      {
+        heading: "The Bigger Questions",
+        paragraphs: [
+          `But perhaps the bigger questions are not about the 220,000 tonnes alone.`,
+          `**What is the carbon footprint of the conference itself? Who gets access, and who gets priced out? Which nonprofits can afford to be part of it? How much of the agenda is shaped by the corporations funding it?**`,
+          `And after all those flights, panels and pledges, what measurable change is actually left behind, when the climate crisis is getting worse by the day?`,
+        ],
+        figures: [{ src: "/stories/climate-week-08.jpg" }],
+      },
+    ],
+  },
 ]
 
 // Newest first; undated stories go last.
