@@ -136,7 +136,7 @@ export default async function StoryPage({ params }: Props) {
 
                 {section.figures?.map((fig) => (
                   <figure key={fig.src} className="post-figure">
-                    <Image src={fig.src} alt={fig.caption ?? ""} width={1080} height={1350} />
+                    <Image src={fig.src} alt={fig.alt ?? fig.caption ?? ""} width={fig.width ?? 1080} height={fig.height ?? 1350} />
                     {fig.caption && <figcaption>{fig.caption}</figcaption>}
                   </figure>
                 ))}

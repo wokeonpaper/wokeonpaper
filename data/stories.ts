@@ -10,6 +10,11 @@ export type StoryTable = {
 export type StoryFigure = {
   src: string
   caption?: string
+  // Alt text when it should differ from the caption, e.g. text inside the image
+  alt?: string
+  // Intrinsic size for cropped figures; defaults to a 1080x1350 slide
+  width?: number
+  height?: number
 }
 
 // Paragraphs, list items and table cells support **bold** text.
@@ -1076,13 +1081,6 @@ const allStories: Story[] = [
     publishedAt: "2026-09-28",
     sections: [
       {
-        heading: "Every Year, the Crisis Gets Worse",
-        paragraphs: [
-          `Every year, Climate Week brings thousands of people together to discuss the climate crisis. Every year, the climate crisis gets worse.`,
-          `Would **cancelling the event itself** be a climate action?`,
-        ],
-      },
-      {
         heading: "Eighteen Climate Weeks Later, the CO₂ Curve Still Has Not Got the Memo",
         paragraphs: [
           `Climate Week began in 2009, when the air held about **387 parts per million** of CO₂. By 2024 it held about **425**. In 2025, fossil fuel emissions hit **another record high**.`,
@@ -1092,6 +1090,9 @@ const allStories: Story[] = [
           {
             src: "/stories/climate-week-02.jpg",
             caption: "CO₂ in the air, 2009–2024. Data from NOAA Mauna Loa annual means, Global Carbon Project 2025, Climate Group.",
+            alt: "Line chart of CO₂ in the air in parts per million, rising every year from about 387 in 2009 to about 425 in 2024.",
+            width: 1080,
+            height: 540,
           },
         ],
       },
@@ -1117,15 +1118,14 @@ const allStories: Story[] = [
       },
       {
         heading: "What One Week in New York Looks Like for Common People",
-        paragraphs: [
-          `**100,000 Indians** would need a whole year to emit what these flights emit in one week. The average Indian emits about 2.2 tonnes of CO₂ a year.`,
-          `That is **3×** the flight emissions of every government delegate at COP29 in Baku, which came to 76,931 tonnes. The unofficial week now outflies the official summit.`,
-          `It works out to **2.75 tonnes per flyer**, on average: more than an average Indian emits in a year, spent on one week of panels.`,
-        ],
+        paragraphs: [],
         figures: [
           {
             src: "/stories/climate-week-04.jpg",
             caption: "Data from Our World in Data (India, 2024) and Communications Sustainability, Nature Portfolio (2026).",
+            alt: "100,000 Indians would need a whole year to emit what these flights emit in one week; the average Indian emits about 2.2 tonnes of CO₂ a year. 3 times the flight emissions of every government delegate at COP29 in Baku, which came to 76,931 tonnes; the unofficial week now outflies the official summit. 2.75 tonnes per flyer, on average: more than an average Indian emits in a year, spent on one week of panels.",
+            width: 1080,
+            height: 835,
           },
         ],
       },
@@ -1135,12 +1135,14 @@ const allStories: Story[] = [
           `Only about **256,000 people** on Earth fly private. That is 0.003% of humanity.`,
           `A private jet emits **10 to 14 times more CO₂** per passenger than a regular airliner. An average Indian needs nearly 14 years to emit that much.`,
           `**Jeff Bezos flew by private jet to COP26**, the UN Climate Change Conference. Aviation data compiled by WingX found that **118 business jets flew into Glasgow and Edinburgh** around the beginning of COP26, with their combined emissions estimated to exceed 1,400 tonnes of CO₂. At COP27, researchers counted around 315 private jet journeys.`,
-          `Surprise: Climate Week NYC does not publish its private jet count.`,
         ],
         figures: [
           {
             src: "/stories/climate-week-05.jpg",
             caption: "Data from Institute for Policy Studies, High Flyers 2026, and Bon Pote.",
+            alt: "A private jet takes off while a puzzled figure thinks: \"Surprise!! Climate Week NY does not publish its private jet count.\"",
+            width: 1080,
+            height: 360,
           },
         ],
       },
@@ -1174,6 +1176,9 @@ const allStories: Story[] = [
           {
             src: "/stories/climate-week-07.jpg",
             caption: "Data from US Presidential Proclamation 10998, Council on Foreign Relations, Grist (April 2026), C&EN (September 2026), Climate Week NYC FAQ.",
+            alt: "A passport stamped \"Visa refused\".",
+            width: 1080,
+            height: 300,
           },
         ],
       },
@@ -1184,7 +1189,7 @@ const allStories: Story[] = [
           `**What is the carbon footprint of the conference itself? Who gets access, and who gets priced out? Which nonprofits can afford to be part of it? How much of the agenda is shaped by the corporations funding it?**`,
           `And after all those flights, panels and pledges, what measurable change is actually left behind, when the climate crisis is getting worse by the day?`,
         ],
-        figures: [{ src: "/stories/climate-week-08.jpg" }],
+        figures: [{ src: "/stories/climate-week-08.jpg", alt: "", width: 1080, height: 370 }],
       },
     ],
   },
