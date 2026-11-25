@@ -19,9 +19,9 @@ export function generateStaticParams() {
 export async function generateMetadata({ params }: Props) {
   const { slug } = await params
   const story = stories.find((s) => s.slug === slug)
-  if (!story) return { title: "Story not found | WokeOnPaper" }
+  if (!story) return { title: "Story not found" }
   return {
-    title: story.title + " | WokeOnPaper",
+    title: story.title,
     description: story.dek,
     openGraph: { title: story.title, description: story.dek, images: [story.cover], type: "article", publishedTime: story.publishedAt },
     twitter: { card: "summary_large_image", title: story.title, description: story.dek, images: [story.cover] },

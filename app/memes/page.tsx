@@ -6,7 +6,7 @@ import { memes } from "@/data/memes"
 import MemeGrid from "./MemeGrid"
 
 export const metadata = {
-  title: "Memes | WokeOnPaper",
+  title: "Memes",
   description:
     "Satire, humour and uncomfortable questions from the social sector.",
 }

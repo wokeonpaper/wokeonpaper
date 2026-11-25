@@ -5,7 +5,7 @@ import SiteHeader from "@/app/components/SiteHeader"
 import SiteFooter from "@/app/components/SiteFooter"
 
 export const metadata = {
-  title: "Stories | WokeOnPaper",
+  title: "Stories",
   description:
     "Long-form reporting and commentary from WokeOnPaper, for people who work in the social sector.",
 }

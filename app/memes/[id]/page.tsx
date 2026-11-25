@@ -21,12 +21,12 @@ export async function generateMetadata({ params }: Props) {
 
   if (!meme) {
     return {
-      title: "Meme not found | WokeOnPaper",
+      title: "Meme not found",
     }
   }
 
   return {
-    title: `${meme.title} | WokeOnPaper`,
+    title: meme.title,
     description: meme.subheading,
   }
 }
