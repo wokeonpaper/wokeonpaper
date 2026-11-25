@@ -2328,6 +2328,17 @@ img {
   min-width: 140px;
 }
 
+.post-table.is-text table {
+  table-layout: fixed;
+}
+
+.post-table.is-text th,
+.post-table.is-text td {
+  text-align: left;
+  white-space: normal;
+  vertical-align: top;
+}
+
 .post-table thead th {
   background: var(--purple);
   color: var(--white);

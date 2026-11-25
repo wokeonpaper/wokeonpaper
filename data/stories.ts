@@ -4,6 +4,8 @@ export type StoryTable = {
   rows: string[][]
   // Row indexes to emphasise, e.g. totals
   highlightRows?: number[]
+  // Every column holds text, not numbers: left-align and split the width evenly
+  textColumns?: boolean
   source?: string
 }
 
@@ -1190,6 +1192,544 @@ const allStories: Story[] = [
           `And after all those flights, panels and pledges, what measurable change is actually left behind, when the climate crisis is getting worse by the day?`,
         ],
         figures: [{ src: "/stories/climate-week-08.jpg", alt: "", width: 1080, height: 370 }],
+      },
+    ],
+  },
+  {
+    id: 15,
+    slug: "philanthropy-boom-inequality",
+    title: "India's Super-Rich Uncles Are Giving More Than Ever. Why Is That Bad News?",
+    dek: "Hold the applause for a minute. A philanthropy boom built on wealth piling up at the top is a symptom of inequality, not a cure for it.",
+    tag: "Philanthropy & Inequality",
+    cover: "/stories/philanthropy-cover.jpg",
+    author: "Social Sector Majdoor Union",
+    authorHandle: "wokeonpaper",
+    readTime: "5 min read",
+    publishedAt: "2026-10-10",
+    sections: [
+      {
+        heading: "Donations by India's Super-Rich in FY 2025",
+        paragraphs: [],
+        table: {
+          title: "India's biggest donors, FY 2025",
+          columns: ["Donor", "Cause · Company", "Donated"],
+          rows: [
+            ["Shiv Nadar & family", "Education · HCL Technologies", "**₹2,708 crore**"],
+            ["Mukesh Ambani & family", "Education · Reliance Industries", "₹626 crore"],
+            ["Bajaj family", "Education · Bajaj Group", "₹446 crore"],
+            ["Kumar Mangalam Birla & family", "Healthcare · Aditya Birla", "₹440 crore"],
+            ["Gautam Adani & family", "Education · Adani Group", "₹386 crore"],
+            ["Nandan Nilekani", "Education · Infosys co-founder", "₹365 crore"],
+          ],
+          highlightRows: [0],
+          source: "EdelGive Hurun India Philanthropy List 2025",
+        },
+      },
+      {
+        heading: "And the Sector Claps",
+        paragraphs: [
+          `Every year, a new philanthropy report comes out. Giving is growing. The rich are generous. Families are stepping up.`,
+          `And the sector claps.`,
+          `**But nobody asks where the money came from.**`,
+        ],
+        list: [
+          `**192 Indians** donated at least ₹5 crore in 2025.`,
+          `**₹10,380 crore** was the total donation in 2025, up **85%** compared with three years ago.`,
+        ],
+      },
+      {
+        heading: "Faster Than Anyone Else's Giving",
+        paragraphs: [
+          `This year's India Philanthropy Report, by Bain & Company and Dasra, says giving by India's super-rich, people worth over ₹1,000 crore, will grow **about 25% every single year**. Faster than anyone else's giving.`,
+          `Sounds like great news, right?`,
+          `**But have you thought about why it is growing so fast?**`,
+        ],
+      },
+      {
+        heading: "India Has Doubled Its Multi-Millionaires in Five Years",
+        paragraphs: [
+          `In just the last five years, India has gone from **about 800** people worth more than ₹1,000 crore to **about 1,700**. Each figure below is 100 of them.`,
+          `That isn't generosity growing. **That's wealth piling up at the top.**`,
+        ],
+        figures: [
+          {
+            src: "/stories/philanthropy-millionaires.jpg",
+            caption: "Data from India Philanthropy Report 2026, Bain & Company and Dasra. Approximate counts for FY20 and FY25.",
+            alt: "Icon chart: 8 figures for about 800 multi-millionaires in FY20, and 17 figures for about 1,700 multi-millionaires in FY25. Each figure is 100 people worth more than ₹1,000 crore.",
+            width: 1080,
+            height: 650,
+          },
+        ],
+      },
+      {
+        heading: "A Symptom, Not a Success Story",
+        paragraphs: [],
+        quote: "When the rich get richer, their giving goes up too. That's a symptom, not a success story. So what is it a symptom of?",
+      },
+      {
+        heading: "Imagine India Is 100 People Who Own ₹100 Between Them",
+        paragraphs: [`Here's how that ₹100 is actually shared.`],
+        table: {
+          title: "If India were 100 people sharing ₹100",
+          columns: ["Who", "What they own"],
+          rows: [
+            ["The richest 10 people", "**₹65**"],
+            ["The 40 in the middle", "₹29"],
+            ["The poorest 50 people", "₹6, shared between all of them"],
+          ],
+          highlightRows: [0],
+          source: "World Inequality Report 2026, India country sheet. Shares of national wealth, 2024, rounded.",
+        },
+      },
+      {
+        heading: "And It Wasn't Always Like This",
+        paragraphs: [
+          `In 1980, the richest 10% took about **a third** of India's income. Today they take **more than half**.`,
+          `The gap between the rich and poor is widening, and the philanthropy boom sits right on top of this curve.`,
+        ],
+        figures: [
+          {
+            src: "/stories/philanthropy-inequality-curve.jpg",
+            caption: "Share of India's income, 1900–2024. Data from World Inequality Report 2026, India Figure 1. Values traced from the published chart.",
+            alt: "Line chart of India's income shares from 1900 to 2024. The richest 10% fall from about 50% to a low near 31% around 1980, then climb to about 58%. The poorest 50% peak near 23% around 1980 and fall to about 15%.",
+            width: 1080,
+            height: 555,
+          },
+        ],
+      },
+      {
+        heading: "The Very Thing the Social Sector Exists to Reduce",
+        paragraphs: [
+          `**Growing philanthropy is a symptom of growing inequality, the very thing the social sector exists to reduce.**`,
+          `But here we are, seeing philanthropy reports celebrate giving simply because it means the social sector will have more money to spend.`,
+        ],
+      },
+      {
+        heading: "Who Really Pays for India's Schools, Hospitals and Rations?",
+        paragraphs: [
+          `Out of every ₹100 spent on them, **₹95 is public money. Your taxes.** Just **₹5** comes from all private giving put together.`,
+          `The rich add the garnish and take the credit. Ordinary taxpayers pay for the meal.`,
+        ],
+        table: {
+          title: "Out of every ₹100 spent on India's social sector",
+          columns: ["Who pays", "Share"],
+          rows: [
+            ["Public money (your taxes)", "**₹95**"],
+            ["All private giving put together", "₹5"],
+          ],
+          highlightRows: [0],
+          source: "India Philanthropy Report 2026, Bain & Company and Dasra. Social sector funding, FY25.",
+        },
+      },
+      {
+        heading: "The Math Nobody Talks About at the Philanthropy Summits",
+        paragraphs: [
+          `Imagine everything India's **350+ billionaires** own is just **₹100**.`,
+        ],
+        table: {
+          title: "If billionaire wealth were ₹100",
+          columns: ["What it adds up to", "Out of ₹100"],
+          rows: [
+            ["Closing India's whole social sector funding gap would cost", "**less than ₹10**"],
+            ["A 2% tax on that wealth would raise", "**₹2**"],
+            ["Everything India's private donors give in a year", "**86 paise**"],
+          ],
+          highlightRows: [2],
+          source: "India Philanthropy Report 2026, Bain & Company and Dasra. Gap ₹16 lakh crore, private giving ₹1.43 lakh crore, billionaire wealth ₹167 lakh crore. The 2% tax is a WokeOnPaper illustration.",
+        },
+      },
+      {
+        heading: "The Money Already Exists",
+        paragraphs: [
+          `The money to fix India's biggest gaps already exists. It sits with a few hundred billionaires. **A small 2% tax on their wealth would bring in more than all of India's donors give in a whole year.**`,
+          `Yet we're asked to celebrate when they give back 86 paise out of every ₹100.`,
+        ],
+      },
+      {
+        heading: "Another Layer of Inequality",
+        paragraphs: [
+          `As giving grows and CSR regulations decide where funding flows, it is creating another layer of inequality.`,
+          `**One state gets seven times more CSR money than eleven states put together.**`,
+        ],
+        figures: [
+          {
+            src: "/stories/philanthropy-csr-states.jpg",
+            caption: "CSR spending, FY 2023-24. Data from the Ministry of Corporate Affairs statement to Parliament.",
+            alt: "Two circles: a small one for ₹818 crore shared by eleven states, and a much larger one for ₹6,066 crore to Maharashtra.",
+            width: 1080,
+            height: 700,
+          },
+        ],
+      },
+      {
+        heading: "More Giving Isn't the Goal. Less Need for It Is.",
+        paragraphs: [
+          `**Fund public systems. Tax extreme wealth. Pay workers fairly.** That's how a country stops depending on charity.`,
+        ],
+        quote: "A sector that celebrates billionaires can't also claim to fight inequality.",
+      },
+    ],
+  },
+  {
+    id: 16,
+    slug: "missing-advocacy",
+    title: "Help the Poor, but Don't Ask Why They're Poor",
+    dek: "Why is advocacy missing from the social sector? Service delivery gets praised and funded. Organisations that question power get a very different welcome.",
+    tag: "Advocacy & Civic Space",
+    cover: "/stories/advocacy-cover.jpg",
+    author: "Social Sector Majdoor Union",
+    authorHandle: "wokeonpaper",
+    readTime: "6 min read",
+    publishedAt: "2026-10-20",
+    sections: [
+      {
+        heading: "The Treatment of NGOs Has Changed Over the Last Decade",
+        paragraphs: [
+          `Organisations focused on service delivery, like sanitation, education, healthcare and disaster response, are praised and welcomed. Especially when they align with government programmes.`,
+          `**Organisations that question power get a very different welcome.**`,
+          `Helping or organising? Guess which one gets funded.`,
+        ],
+      },
+      {
+        heading: "The 'Good NGO' vs 'Bad NGO' Divide",
+        paragraphs: [],
+        table: {
+          title: "How the line gets drawn",
+          textColumns: true,
+          columns: ["The 'good NGO'", "The 'bad NGO'"],
+          rows: [
+            ["Fills the service delivery gaps where the government is absent", "Works with Dalits, Adivasis, Muslims, LGBTQ+ and other excluded groups"],
+            ["Avoids questioning policy or structural inequality", "Focuses on rights, advocacy and dissent"],
+            ["Aligns with government schemes", "Challenges state actions and exposes unlawful practices"],
+            ["Is seen as helping, not organising", "Speaks of justice, equity and accountability"],
+          ],
+        },
+        quote: "The line is drawn less by legality and more by political alignment.",
+      },
+      {
+        heading: "A Saint or a Communist",
+        paragraphs: [
+          `NGOs today respond to suffering, but **rarely question the systems that cause it.**`,
+        ],
+        quote: "When I give food to the poor, they call me a saint. When I ask why the poor have no food, they call me a communist.",
+        quoteAttribution: "Dom Hélder Câmara, Archbishop of Olinda and Recife, Brazil",
+      },
+      {
+        heading: "CSR Money Funds Helping, Not Organising",
+        paragraphs: [
+          `**₹40,794 crore** was spent on CSR in FY25, a record high.`,
+          `**Service delivery fits the CSR list neatly. Rights, advocacy and dissent do not.** A CSIP Ashoka study found that rights work in India runs almost entirely on private philanthropy, not CSR or government money.`,
+        ],
+        table: {
+          title: "Where CSR money went in FY25",
+          columns: ["Area", "₹ crore"],
+          rows: [
+            ["Education", "13,877"],
+            ["Healthcare", "8,531"],
+            ["Everything else", "18,386"],
+            ["**Total**", "**40,794**"],
+          ],
+          highlightRows: [3],
+          source: "Bharat CSR Performance Report 2026, CSIP Ashoka University.",
+        },
+      },
+      {
+        heading: "Funders Pay for Outputs, Not for Advocacy",
+        paragraphs: [
+          `Advocacy is not just an NGO's responsibility. When funding work that challenges government policies carries risks, **those risks should not be borne by NGOs alone.**`,
+        ],
+        list: [
+          `**83%** of Indian NGOs cannot pay for the core functions that keep them resilient.`,
+          `**5 to 15%** is the indirect cost cap many funders set. Less than half of what NGOs need. (Data from The Bridgespan Group, Pay What It Takes India research.)`,
+        ],
+        quote: "Funders and corporates must share the responsibility of backing advocacy, even when it means supporting work that those in power may not welcome.",
+      },
+      {
+        heading: "Then Came the FCRA Squeeze",
+        paragraphs: [
+          `**16,000+** civil society organisations lost their FCRA licence between 2015 and 2024, as per Home Ministry data.`,
+        ],
+        list: [
+          `**The 2020 amendment** capped admin spending at 20% and banned passing foreign grants on to smaller, grassroots groups.`,
+          `**Rated 'repressed':** India's civic space rating from CIVICUS Monitor since 2019. Added to its watchlist in July 2026.`,
+        ],
+        figures: [
+          {
+            src: "/stories/advocacy-fcra-cartoon.jpg",
+            caption: "Data from MHA via The Tribune, CIVICUS Monitor.",
+            alt: "Cartoon: a smiling politician holds a sheet marked \"Electoral Bonds\" and a money bag marked \"PM Cares\", saying \"Let me secure my foreign funds...\", while a page marked \"Foreign funds for NGOs\" is swept away.",
+            width: 1080,
+            height: 500,
+          },
+        ],
+      },
+      {
+        heading: "So What Counts as Acceptable Civil Society Work Now?",
+        paragraphs: [],
+        table: {
+          title: "After the FCRA crackdown",
+          textColumns: true,
+          columns: ["Still funded", "Disappearing"],
+          rows: [
+            ["Service delivery", "Human rights work"],
+            ["Work aligned with government schemes", "Defending democratic freedoms"],
+            ["Safe, apolitical themes", "Policy advocacy and dissent"],
+          ],
+          source: "Deccan Herald analysis of funding after the FCRA crackdown.",
+        },
+        quote: "The government didn't ban advocacy. They just made it unaffordable.",
+      },
+      {
+        heading: "NGOs Have Turned Structural Inequality Into Development Jargon",
+        paragraphs: [
+          `Anthropologist James Ferguson called development an **anti-politics machine**. It turns questions of power into technical problems.`,
+        ],
+        table: {
+          title: "The problem, and what the proposal calls it",
+          textColumns: true,
+          columns: ["The problem", "The jargon"],
+          rows: [
+            ["Hunger", "Nutrition intervention"],
+            ["Forced displacement", "Rehabilitation package"],
+            ["Caste exclusion", "Inclusion metric"],
+            ["Unpaid wages", "Livelihood linkage"],
+          ],
+        },
+        quote: "Once the problem becomes technical, nobody has to be held accountable.",
+      },
+      {
+        heading: "People Saw This Coming",
+        paragraphs: [
+          `The dangers of turning social change into a funded, managed and professionalised industry were named long ago.`,
+        ],
+        list: [
+          `**Arundhati Roy** warned in 2004 about the NGO-isation of resistance, where public anger gets turned into funded, polite projects.`,
+          `**INCITE!**, in their 2007 book The Revolution Will Not Be Funded, named the non-profit industrial complex, where movements end up managed by funders.`,
+          `**Anand Giridharadas**, author of Winners Take All (2018), tells how elites fund change that never threatens their own position.`,
+        ],
+      },
+      {
+        heading: "Every Right We Celebrate Came From Organising",
+        paragraphs: [
+          `Not from becoming a delivery arm of government.`,
+        ],
+        list: [
+          `**RTI Act 2005** grew out of MKSS public hearings in Rajasthan led by Aruna Roy, Nikhil Dey and Shankar Singh.`,
+          `**NREGA 2005** was pushed by workers' movements and campaigners demanding a legal right to work. (Now replaced by the VB–G RAM G Act, 2025, which came into force on 1 July 2026.)`,
+          `**Food Security Act 2013** followed the Right to Food campaign and the PUCL case in the Supreme Court.`,
+        ],
+        quote: "When NGOs provide essential services like education, healthcare and livelihoods, they act as a sponge, absorbing public pressure on the government to improve its own services.",
+      },
+      {
+        heading: "So What's the Solution? Bringing Advocacy Back",
+        paragraphs: [
+          `Remember what Lalu Ji once told Mamata Didi during a parliamentary debate over the Railways Ministry? When Mamata Didi said, "Humne nahi maanga tha" (We didn't ask for it), Lalu Ji replied:`,
+        ],
+        figures: [
+          {
+            src: "/stories/advocacy-nahi-manga.jpg",
+            alt: "Lalu Prasad Yadav in Parliament, with a speech bubble: \"Nahi manga tha, toh nahi milega.\" Beside him: \"If you didn't ask for it, you won't get it now or ever. The lesson is, you need to ask.\"",
+            width: 960,
+            height: 350,
+          },
+        ],
+      },
+      {
+        heading: "If You Are an NGO",
+        paragraphs: [
+          `**Proactively include advocacy in funding proposals** and negotiate with donors to allocate even a modest share of the budget to it, despite potential resistance.`,
+        ],
+      },
+      {
+        heading: "And If You Are a Funder or Donor",
+        paragraphs: [
+          `Remember what Gandhi tells Munna in Lage Raho Munna Bhai?`,
+        ],
+        figures: [
+          {
+            src: "/stories/advocacy-munna-bhai.jpg",
+            alt: "Gandhi from Lage Raho Munna Bhai, with a speech bubble: \"Jis raah pe tum chal rahe ho beta, ek din buri tarah phasoge...\" Beside him: \"Funders and donors, you are on the wrong path if you are just funding service delivery.\"",
+            width: 960,
+            height: 440,
+          },
+        ],
+      },
+      {
+        heading: "Funding Only Delivery Can Do More Harm Than Good",
+        paragraphs: [
+          `If you support NGOs only to deliver programmes and refuse to fund advocacy, **you risk doing more harm than good.** Your money may reach the communities an NGO directly works with, but advocacy can change policies and systems that affect millions.`,
+        ],
+      },
+      {
+        heading: "Service Delivery Feeds People. Advocacy Asks Why They Are Hungry.",
+        paragraphs: [
+          `The sector needs both. **Right now it is only allowed one.**`,
+          `Sources: Bharat CSR Performance Report 2026, The Bridgespan Group, MHA data via The Tribune, CIVICUS Monitor, CSIP Ashoka University, Deccan Herald, James Ferguson (1990), INCITE! (2007).`,
+        ],
+      },
+    ],
+  },
+  {
+    id: 17,
+    slug: "pay-parity",
+    title: "The Closer You Are to the Ground, the Less You Get Paid",
+    dek: "Why does a social sector job pay ₹2 LPA in Jharkhand and ₹8 LPA in Delhi? Kaam wahi, daam wahi.",
+    tag: "Workers & Pay",
+    cover: "/stories/pay-parity-cover.jpg",
+    author: "Social Sector Majdoor Union",
+    authorHandle: "wokeonpaper",
+    readTime: "6 min read",
+    publishedAt: "2026-10-30",
+    sections: [
+      {
+        heading: "Meet Sunita and Arjun. They Work on the Same Project.",
+        paragraphs: [
+          `Sunita is a field coordinator in Gumla, Jharkhand. She earns **₹18,000 a month**. Arjun is a programme associate in New Delhi. He earns **₹64,000 a month**.`,
+          `**Arjun earns about 3.5 times what Sunita does.**`,
+          `Who is closer to the problem? Who gets paid for it?`,
+        ],
+        figures: [
+          {
+            src: "/stories/pay-parity-sunita-arjun.jpg",
+            caption: "Sunita and Arjun are illustrative. Their pay is based on job portal data from Indeed and Glassdoor, 2025 to 2026.",
+            alt: "Two cards. Sunita, Field Coordinator, Gumla, Jharkhand: walks to 30 villages a week, speaks Kurukh, Sadri and Hindi, knows every family by name. Arjun, Programme Associate, New Delhi: turns Sunita's field notes into donor reports; fluent English, well known college, great on Zoom.",
+            width: 1080,
+            height: 630,
+          },
+        ],
+      },
+      {
+        heading: "What the Job Portals Show",
+        paragraphs: [
+          `**A field coordinator in Jharkhand earns less than the average salaried man in India.** A programme associate in Delhi earns roughly three to three and a half times more.`,
+          `Titles differ and portal data is self-reported, but the pattern repeats across portals.`,
+        ],
+        figures: [
+          {
+            src: "/stories/pay-parity-portals.jpg",
+            caption: "Monthly pay, in ₹. Data from Indeed (Jharkhand field coordinator, Delhi programme associate), Glassdoor New Delhi median, PLFS Annual Report 2025, MoSPI.",
+            alt: "Bar chart of monthly pay: field coordinator, Jharkhand ₹18,000; average salaried man, India ₹24,217; programme associate, Delhi ₹50,393; programme associate, New Delhi ₹64,167.",
+            width: 1080,
+            height: 490,
+          },
+        ],
+      },
+      {
+        heading: "“But Delhi Is Expensive, Na?”",
+        paragraphs: [
+          `Fair. Arjun pays more rent than Sunita. So use the government's own yardstick. Under the 7th Pay Commission, the same central government post gets **30% of basic pay as HRA in Delhi and 10% in a small town**. The city premium is 20% of basic pay, not 200%.`,
+        ],
+        table: {
+          title: "Now let's be generous",
+          columns: ["Step", "Monthly pay"],
+          rows: [
+            ["Arjun in Delhi", "₹64,167"],
+            ["Minus 30% for rent, travel, everything", "− ₹19,250"],
+            ["**Still on the table**", "**₹44,917**"],
+            ["Sunita in Gumla", "₹18,000"],
+          ],
+          highlightRows: [2],
+          source: "HRA rates from Ministry of Finance OM on 7th CPC, revised when DA crossed 50%. The 30% cut is a WokeOnPaper illustration.",
+        },
+        quote: "₹44,917 vs Sunita's ₹18,000. Still 2.5 times more. Rent explains part of the gap. It doesn't explain the rest.",
+      },
+      {
+        heading: "To Be or Not to Be Grounded?",
+        paragraphs: [
+          `The logic is simple. In the hierarchy of the development sector, **the further you are from the ground, the more you have.**`,
+        ],
+        list: [
+          `**Better pay.** The further you are from the ground, the better you're paid. The job portal data says so.`,
+          `**Better networking status.** Sector events, meetups, panels and dinners happen in cities. Sunita in Gumla rarely makes it into the room.`,
+          `**A faster climb up the career ladder.** Networks and visibility get you promoted. Field work is visible. Field workers, not so much.`,
+          `**Better work-life balance.** Movies, cafes, yoga classes, live events. Who is more likely to enjoy them, Sunita in Gumla or Arjun in Delhi? You know the answer.`,
+        ],
+        quote: "Ironically, the ground is where the work is.",
+      },
+      {
+        heading: "Is It the Degree, or the Name on It?",
+        paragraphs: [
+          `Economist Sheetal Sekhri compared students just above and just below the cutoff for India's elite public colleges. They had the **same** exit test scores at graduation. Yet the elite college graduates earned **higher** salaries.`,
+          `**The development sector has its own prestige economy.** Institutions such as Ashoka University, ISDM, Delhi School of Social Work, TISS and others provide influential networks, professional language and sectoral legitimacy. These advantages can improve access to better-paid metropolitan roles.`,
+          `Practitioners with comparable skills may face unequal opportunities. Not because they contribute less, but because their credentials carry different market value.`,
+          `Source: Sekhri (2020), Prestige Matters, American Economic Journal: Applied Economics.`,
+        ],
+        quote: "Same marks. Different networks. Different pay.",
+      },
+      {
+        heading: "And Then, the Surname",
+        paragraphs: [
+          `Same education, same experience, different pay. Oxfam India's Discrimination Report 2022 used government survey data to measure how much of the gap is plain discrimination.`,
+        ],
+        table: {
+          title: "Mean monthly income, 2019-20",
+          columns: ["Group", "Income"],
+          rows: [
+            ["General category", "₹20,346"],
+            ["SC and ST", "₹15,312"],
+          ],
+          source: "Oxfam India, India Discrimination Report 2022, using PLFS 2019-20 and NSS 2004-05 data.",
+        },
+        list: [
+          `**79%** of the earnings gap for urban SC and ST casual workers is down to discrimination.`,
+          `**68%** of the salaried job gap for urban Muslims is discrimination, up from 59% in 2004-05.`,
+        ],
+        quote: "The sector hires from the same market. Why would it be any different?",
+      },
+      {
+        heading: "“But You're Not Here for the Money, Right?”",
+        paragraphs: [
+          `The sector's favourite line has a name in research. Psychologists call it **passion exploitation**.`,
+          `**8 studies. 2,400+ people.** People judged it more acceptable to make passionate workers do extra, unpaid and even demeaning work than workers who were not seen as passionate. Passion became the licence for poor treatment.`,
+          `In the social sector, some of the most passionate people are those from the communities themselves. **Who has a greater stake in change than those who live with the consequences of inequality every day?**`,
+          `Yet, they are often the very people asked to settle for less.`,
+          `Source: Kim, Campbell, Shepherd and Kay (2020), Journal of Personality and Social Psychology.`,
+        ],
+        quote: "Passion doesn't pay rent. Not in Ranchi, not in Delhi.",
+      },
+      {
+        heading: "At the Very Bottom, They're Not Even Called Workers",
+        paragraphs: [
+          `**₹3,500 a month.** That is the central government's fixed incentive for an ASHA, India's frontline health activist. It was raised from ₹2,000 in 2025, the first hike in 18 years, for over 10 lakh women.`,
+          `**One month of Arjun's pay equals 18 months of an ASHA's fixed incentive.**`,
+          `ASHAs also earn task-based incentives and state top-ups. They are still classed as honorary volunteers, not employees.`,
+          `Data from Ministry of Health replies in Parliament, 2025. Ratio uses the Glassdoor New Delhi median.`,
+        ],
+      },
+      {
+        heading: "The Pay Ladder Looks a Lot Like the Caste and Class Ladder",
+        paragraphs: [
+          `Field teams like Sunita's are often Adivasi, Dalit, local and first-generation graduates. Headquarters are often metro, English-speaking and elite college. **The pay ladder often mirrors the caste and class ladder.**`,
+        ],
+        list: [
+          `**70%** of NGOs led by Dalit, Bahujan or Adivasi leaders had no operating surplus in three years, against 45% of other NGOs.`,
+          `**5%** of funders track who leads the organisations serving marginalised communities.`,
+        ],
+        quote: "The social sector reproduces the very hierarchy it exists to dismantle.",
+      },
+      {
+        heading: "So What's the Fix? Pay Parity, Backed by Policy and Practice",
+        paragraphs: [],
+        list: [
+          `**If you fund:** treat field staff salaries as core programme costs, not merely project expenses. When grants allocate too little for operational costs, organisations struggle to pay the people doing the actual work. Ask grantees to disclose pay ratios, alongside beneficiary numbers, to understand how resources are distributed.`,
+          `**If you run an NGO:** publish salary bands in every job posting to make compensation transparent. Set pay ratios between the highest- and lowest-paid employees to limit disparities. Recognise local language skills and lived experience as professional qualifications, and pay for them accordingly.`,
+        ],
+      },
+      {
+        heading: "Kaam Wahi. Daam Wahi.",
+        paragraphs: [
+          `Same work. Same pay.`,
+          `**A sector that pays more the further you get from the ground cannot credibly claim to fight inequality.**`,
+          `Sources: Indeed and Glassdoor salary data (2023 to 2026), PLFS Annual Report 2025 (MoSPI), Ministry of Finance HRA orders under the 7th CPC, Sekhri 2020, Oxfam India Discrimination Report 2022, Kim et al. 2020, The Bridgespan Group PWIT India (2021, 2022), Ministry of Health replies in Parliament 2025. Pay ratio examples from Nonprofit Quarterly and FoodShare Toronto.`,
+        ],
+        figures: [
+          {
+            src: "/stories/pay-parity-protest.jpg",
+            alt: "Silhouetted protesters holding placards reading \"Same work, same pay\", \"Kaam wahi, daam wahi\" and \"Equal pay, fair pay\".",
+            width: 520,
+            height: 345,
+          },
+        ],
       },
     ],
   },

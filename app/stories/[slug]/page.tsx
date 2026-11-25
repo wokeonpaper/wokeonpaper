@@ -90,7 +90,7 @@ export default async function StoryPage({ params }: Props) {
                 )}
 
                 {section.table && (
-                  <figure className="post-table">
+                  <figure className={section.table.textColumns ? "post-table is-text" : "post-table"}>
                     <figcaption className="post-table-title">{section.table.title}</figcaption>
                     <div className="post-table-scroll">
                       <table>
