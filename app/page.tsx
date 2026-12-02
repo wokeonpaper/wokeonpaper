@@ -5,6 +5,7 @@ import SiteFooter from "@/app/components/SiteFooter"
 import HeroFrame from "@/app/components/HeroFrame"
 import DidYouKnow from "@/app/components/DidYouKnow"
 import CommunityTweets from "@/app/components/CommunityTweets"
+import SponsoredTurtleForum from "@/app/components/SponsoredTurtleForum"
 import { stories, formatStoryDate } from "@/data/stories"
 
 const CONTRIBUTION_THEMES = [
@@ -245,6 +246,8 @@ export default function Home() {
           </li>
         </ul>
       </section>
+
+      <SponsoredTurtleForum />
 
       <DidYouKnow />
 

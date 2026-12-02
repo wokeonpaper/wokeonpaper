@@ -3960,6 +3960,154 @@ img {
 }
 
 /* =========================
+   SPONSORED (Turtle Forum)
+   ========================= */
+
+.sponsored {
+  padding: 0 5vw 5vw;
+  background: var(--paper);
+}
+
+.sponsored-inner {
+  position: relative;
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 44px 52px;
+  background: var(--white);
+  border: 1px solid var(--line);
+  border-radius: 20px;
+  display: grid;
+  grid-template-columns: 200px 1fr;
+  gap: 40px;
+  align-items: center;
+}
+
+.sponsored-tag {
+  position: absolute;
+  top: 18px;
+  right: 22px;
+  padding: 4px 10px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--muted);
+  letter-spacing: 0.02em;
+}
+
+.sponsored-art img {
+  width: 100%;
+  height: auto;
+}
+
+.sponsored-kicker {
+  margin: 0 0 10px;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: #1b9f58;
+}
+
+.sponsored-copy h2 {
+  margin: 0;
+  font-family: "Space Grotesk", Arial, sans-serif;
+  font-size: clamp(24px, 2.6vw, 34px);
+  line-height: 1.1;
+  letter-spacing: -0.03em;
+  color: var(--ink);
+}
+
+.sponsored-lede {
+  margin: 14px 0 0;
+  max-width: 620px;
+  font-size: 16px;
+  line-height: 1.55;
+  color: var(--muted);
+}
+
+.sponsored-facts {
+  margin: 24px 0 0;
+  padding: 0;
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+}
+
+.sponsored-facts li {
+  padding-left: 14px;
+  border-left: 3px solid #b0cd55;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.sponsored-facts strong {
+  font-size: 15px;
+  color: var(--ink);
+}
+
+.sponsored-facts span {
+  font-size: 14px;
+  line-height: 1.4;
+  color: var(--muted);
+}
+
+.sponsored-ctas {
+  margin-top: 26px;
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  flex-wrap: wrap;
+}
+
+.sponsored-ctas .hero-button {
+  margin-top: 0;
+}
+
+.sponsored-ctas .hero-button:hover {
+  background: var(--purple);
+  color: var(--white);
+}
+
+.sponsored-textlink {
+  font-weight: 600;
+  color: var(--purple);
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+.sponsored-note {
+  max-width: 1100px;
+  margin: 14px auto 0;
+  text-align: center;
+  font-size: 14px;
+  color: var(--muted);
+}
+
+.sponsored-note a {
+  font-weight: 600;
+  color: var(--purple);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+@media (max-width: 800px) {
+  .sponsored-inner {
+    grid-template-columns: 1fr;
+    gap: 20px;
+    padding: 52px 26px 32px;
+  }
+  .sponsored-art {
+    max-width: 120px;
+  }
+  .sponsored-facts {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* =========================
    PARTICIPATE FORM
    ========================= */
 
